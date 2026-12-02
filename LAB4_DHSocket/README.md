@@ -1,1 +1,5 @@
+THỰC HÀNH: LAB 4 TRAO ĐỔI KHÓA DIFFIE–HELLMAN VÀ TCP
+Họ tên: Trần Mỹ Quyên
+Mssv: 1150070037
+Lớp 11_TMĐT
 
